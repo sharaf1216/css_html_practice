@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&family=Lobster&display=swap');
+
+.google-font {
+  font-family: 'Lobster', cursive;
+  font-size: 24px;
+}
+
+.font-size {
+  font-size: 18px; /* px */
+}
+
+.text-transform {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.text-shadow {
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
